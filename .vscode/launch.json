@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "Debug current day (example input)",
+            "program": "${workspaceFolder}/build/debug/${fileBasenameNoExtension}",
+            "args": [
+                "${workspaceFolder}/inputs/${fileBasenameNoExtension}-example.txt"
+            ],
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "build"
+        },
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "Debug current day (real input)",
+            "program": "${workspaceFolder}/build/debug/${fileBasenameNoExtension}",
+            "args": [
+                "${workspaceFolder}/inputs/${fileBasenameNoExtension}.txt"
+            ],
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "build"
+        }
+    ]
+}
